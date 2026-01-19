@@ -1,0 +1,155 @@
+body {
+    background-color: hsl(0, 0%, 8%);
+}
+
+.container {
+    margin-top: 150px;
+    width: 350px;
+    height: 620px;
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 10px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.container .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+}
+
+.container .col {
+    flex: 0 0 auto;
+    width: auto;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+img {
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.inter-400 {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    font-size: 28px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.h6-1 {
+    font-weight: 600;
+    color: hsl(75, 94%, 57%);
+    font-size: 14px;
+    margin-top: -1px;
+
+}
+
+.h6-2 {
+    font-weight: 400;
+    color: hsl(0, 0%, 63%);
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.div-1 {
+    margin-top: 15px;
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.5s ease;
+}
+
+.div-1:hover {
+    background-color: hsl(75, 94%, 57%);
+}
+
+.a-1 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.div-1:hover .a-1 {
+    color: hsl(0, 0%, 12%);
+}
+
+.a-2 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+}
+
+.div-1:hover .a-2 {
+    color: hsl(0, 0%, 12%);
+}
+
+.a-3 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+}
+
+.div-1:hover .a-3 {
+    color: hsl(0, 0%, 12%);
+}
+
+.a-4 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+}
+
+.div-1:hover .a-4 {
+    color: hsl(0, 0%, 12%);
+}
+
+.a-5 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+}
+
+.div-1:hover .a-5 {
+    color: hsl(0, 0%, 12%);
+}
+
+.a-6 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+}
+
+.div-1:hover .a-6 {
+    color: hsl(0, 0%, 12%);
+}
+
+a:hover {
+    text-decoration: none;
+}
